@@ -18,7 +18,7 @@ Second-year **B.Tech Electronics and Communication Engineering (ECE)** undergrad
 
 ### Featured Engineering Work
 
-* **AeroBastion — Adaptive High-Altitude Anti-Drone System (SIH 2026 | Team VyomDrishti)**
+* **[AeroBastion — Adaptive High-Altitude Anti-Drone System](https://github.com/Shashwat-Mishra-ece/aerobastion-adaptive-stabilization) (SIH 2026 | Team VyomDrishti)**
   * Engineered an **ESP32** + **ESP32-CAM** embedded stabilization and telemetry architecture designed for extreme high-altitude conditions (high winds, low pressure, and sub-zero temperatures).
   * Implemented **Kalman-filtered** multi-sensor fusion (**MPU6050 IMU**, **BMP280**, **DHT11**, **GPS**) and **gain-scheduled PID control** with sensor bias compensation to suppress wind-induced gimbal jitter.
   * Built a real-time system health estimator (**Normal / Degraded / Critical**) streaming diagnostics to an on-board **OLED display** and **Firebase** dashboard.
